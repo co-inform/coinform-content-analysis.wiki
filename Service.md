@@ -1,0 +1,1 @@
+3rd party APIs such as `TWEEPY` is defined in `service`
