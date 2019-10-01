@@ -1,0 +1,1 @@
+Response objects of API described in `\responses`.
